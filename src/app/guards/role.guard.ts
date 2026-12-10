@@ -45,6 +45,7 @@ export class RoleGuard implements CanActivate {
       case 2: return 'tesoreria';
       case 3: return 'coordinador';
       case 4: return 'administrador';
+      case 6: return 'ministracion';
       default: return '';
     }
   }

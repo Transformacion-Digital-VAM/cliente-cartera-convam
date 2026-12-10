@@ -55,6 +55,7 @@ export interface RegisterResponse {
 export class AuthService {
   getRouteByRoleId(rol_id: number): string {
     switch (rol_id) {
+      case 6: return '/dashboard';
       case 4: return '/admin-control';
       case 3: return '/domiciliacion';
       case 2: return '/dashboard';
@@ -584,6 +585,7 @@ export class AuthService {
       case 2: return 'tesoreria';
       case 3: return 'coordinador';
       case 4: return 'administrador';
+      case 6: return 'ministracion';
       default: return '';
     }
   }
@@ -633,6 +635,8 @@ export class AuthService {
       case 'tesoreria':
         return '/solicitud';
       case 'ejecutiva':
+        return '/dashboard';
+      case 'ministracion':
         return '/dashboard';
       default:
         return '/dashboard';

@@ -5,8 +5,8 @@
     </a>
 
     <ul class="nav">
-      <!-- Dashboard: ejecutiva, tesoreria, coordinador, admin -->
-      <li class="nav-item" *ngIf="isEjecutiva || isTesoreria || isCoordinador || isAdmin">
+      <!-- Dashboard: ejecutiva, tesoreria, coordinador, admin, ministracion -->
+      <li class="nav-item" *ngIf="isEjecutiva || isTesoreria || isCoordinador || isAdmin || isMinistracion">
         <a class="nav-link text-dark fw-semibold" routerLink="/dashboard">Dashboard</a>
       </li>
 
@@ -30,13 +30,13 @@
         <a class="nav-link text-dark fw-semibold" routerLink="/domiciliacion">Domiciliación</a>
       </li>
 
-      <!-- Ministración: ejecutiva, tesoreria, coordinador, admin -->
-      <li class="nav-item" *ngIf="isEjecutiva || isTesoreria || isCoordinador || isAdmin">
+      <!-- Ministración: ejecutiva, tesoreria, coordinador, admin, ministracion -->
+      <li class="nav-item" *ngIf="isTesoreria || isCoordinador || isAdmin || isMinistracion">
         <a class="nav-link text-dark fw-semibold" routerLink="/ministracion">Ministración</a>
       </li>
 
-      <!-- Cartera: ejecutiva, tesoreria, coordinador, admin -->
-      <li class="nav-item" *ngIf="isEjecutiva || isTesoreria || isCoordinador || isAdmin">
+      <!-- Cartera: ejecutiva, tesoreria, coordinador, admin, ministracion -->
+      <li class="nav-item" *ngIf="isEjecutiva || isTesoreria || isCoordinador || isAdmin || isMinistracion">
         <a class="nav-link text-dark fw-semibold" routerLink="/cartera">Cartera</a>
       </li>
 
@@ -48,7 +48,8 @@
 
     <div class="user-menu d-flex align-items-center">
       <div class="dropdown" *ngIf="user as u">
-        <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+        <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+          aria-expanded="false">
           <i class="bi bi-person-circle me-2"></i>
           {{ user.nombre || user.usuario }}
         </button>

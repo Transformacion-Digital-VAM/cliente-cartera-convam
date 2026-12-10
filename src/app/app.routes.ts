@@ -26,7 +26,7 @@ export const routes: Routes = [
 
   // Rutas con acceso por roles
   { path: 'dashboard', component: HomeComponent, canActivate: [RoleGuard],
-    data: { expectedRoles: ['ejecutiva','tesoreria','coordinador','administrador'], breadcrumb: 'Dashboard de cartera' } },
+    data: { expectedRoles: ['ejecutiva','tesoreria','coordinador','administrador','ministracion'], breadcrumb: 'Dashboard de cartera' } },
 
   { path: 'enroll-customer', component: EnrollCustomerComponent, canActivate: [RoleGuard],
     data: { expectedRoles: ['ejecutiva','coordinador','administrador'], breadcrumb: 'Alta de Cliente' } },
@@ -38,13 +38,13 @@ export const routes: Routes = [
     data: { expectedRoles: ['tesoreria','coordinador','administrador'], breadcrumb: 'Solicitudes' } },
 
   { path: 'ministracion', component: MinistracionComponent, canActivate: [RoleGuard],
-    data: { expectedRoles: ['ejecutiva','tesoreria','coordinador','administrador'], breadcrumb: 'Ministración de Créditos' } },
+    data: { expectedRoles: ['ejecutiva','tesoreria','coordinador','administrador','ministracion'], breadcrumb: 'Ministración de Créditos' } },
 
   { path: 'domiciliacion', component: CreditAddressComponent, canActivate: [RoleGuard],
     data: { expectedRoles: ['coordinador','administrador'], breadcrumb: 'Domiciliación' } },
 
   { path: 'cartera', component: FinancialHistoryComponent, canActivate: [RoleGuard],
-    data: { expectedRoles: ['ejecutiva','tesoreria','coordinador','administrador'], breadcrumb: 'Cartera' } },
+    data: { expectedRoles: ['ejecutiva','tesoreria','coordinador','administrador','ministracion'], breadcrumb: 'Cartera' } },
 
   { path: '**', redirectTo: 'dashboard' }
 ];

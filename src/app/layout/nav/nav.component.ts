@@ -67,6 +67,7 @@ export class NavComponent implements OnInit, OnDestroy {
   public isEjecutiva = false;
   public isTesoreria = false;
   public isCoordinador = false;
+  public isMinistracion = false;
 
   constructor(private authService: AuthService, private router: Router) {}
 
@@ -77,6 +78,7 @@ export class NavComponent implements OnInit, OnDestroy {
       this.isCoordinador = !!user && user.rol_id === 3;
       this.isTesoreria = !!user && user.rol_id === 2;
       this.isEjecutiva = !!user && user.rol_id === 1;
+      this.isMinistracion = !!user && user.rol_id === 6;
     });
   }
 

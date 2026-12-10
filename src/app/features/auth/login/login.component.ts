@@ -23,7 +23,8 @@ export class LoginComponent {
     1: { nombre: 'ejecutiva', ruta: '/dashboard' },
     2: { nombre: 'tesoreria', ruta: '/solicitud' },
     3: { nombre: 'coordinador', ruta: '/domiciliacion' },
-    4: { nombre: 'administrador', ruta: '/admin-control' }
+    4: { nombre: 'administrador', ruta: '/admin-control' },
+    6: { nombre: 'ministracion', ruta: '/dashboard' }
   };
 
   constructor(
