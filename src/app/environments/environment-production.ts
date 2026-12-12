@@ -4,7 +4,7 @@ export const environment = {
     // apiUrl: 'https://servidor-cartera-convam.onrender.com/api',
     //apiUrl: 'https://servidor-cartera-convam-1bdl.onrender.com/api',
     firebaseConfig: {
-        apiKey: "AIzaSyChIpIvjSg0Rqe5A_sv0tiGjA286CabasE",
+
         authDomain: "convam-cartera.firebaseapp.com",
         projectId: "convam-cartera",
         storageBucket: "convam-cartera.firebasestorage.app",
